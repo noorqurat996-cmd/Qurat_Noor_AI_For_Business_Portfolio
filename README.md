@@ -8,7 +8,7 @@ Project 5 (dimensionality reduction) was my most surprising result. PCA with 95%
 The main skills I developed are data preprocessing and feature scaling, cross-validation, hyperparameter tuning (grid and randomized search), model evaluation (precision, recall, RMSE, confusion matrices), visualization, and text vectorization. Together these projects prepared me for real business tasks such as price prediction, customer classification, churn analysis and spam or fraud detection, where the right metric and an honest evaluation matter as much as the model itself.<br>
 <br>
 AI Statement<br>
-I used generative AI tools (ChatGPT and Google Gemini) as a study aid during these projects. I used them to understand concepts such as PCA, t-SNE, random forests, Keras, TensorFlow and early stopping, to help organize my written explanations, and to generate code for the optional extension tasks, such as the digit-3 classifier in Project 2. I ran the notebooks myself, checked the outputs, and wrote the reflections in my own words. 
+I used generative AI tools (ChatGPT and Google Gemini) as a study aid during these projects. I used them to understand concepts such as PCA, t-SNE, random forests, Keras, TensorFlow and early stopping, to help organize my written explanations, and to generate code for the optional extension tasks, such as the digit-3 classifier in Project 2. I ran the notebooks myself, checked the outputs, and wrote the reflections in my own words. <br>
 <br>
 Projects completed in this course:<br>
 Project 1 Chapter 1: Machine Learning Review<br>
@@ -20,4 +20,4 @@ Project 6 Chapter 10: Artificial Neural Networks<br>
 Project 7 Chapter 16: Natural Language Processing<br>
 <br>
 Link to the Project Notebooks:<br>
-Link to Project on Google https://drive.google.com/drive/folders/1eLq4mf4dMd01ifXr1q-GsaTdFujbRyo0?usp=sharing 
+[Link to Project on Google](https://drive.google.com/drive/folders/1eLq4mf4dMd01ifXr1q-GsaTdFujbRyo0?usp=sharing)
